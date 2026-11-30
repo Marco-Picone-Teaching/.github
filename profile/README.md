@@ -28,6 +28,13 @@ Each course or activity selects the modules it needs, so that all of them share 
     - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/programming-and-software-engineering/python-advanced-topics/python_advanced_topics.md)
   - *🛠️ Source Code - Playground*
     - [Python Advanced Topics - Playground](https://github.com/Marco-Picone-Teaching/python-advanced-topics-playground)
+   
+**📚 IoT Software Design - From an Idea to Working Software**
+  - *📖 Lecture*
+    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/iot-software-project-design)
+  - *🛠️ Source Code - Playground & Laboratory*
+    - [IoT Software Design - Playground](https://github.com/Marco-Picone-Teaching/iot-software-project-design-playground)
+    - [IoT Software Design - Laboratory]()
 
 ## 🔌 Communication Protocols & Patterns
 
