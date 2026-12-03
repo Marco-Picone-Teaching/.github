@@ -121,7 +121,8 @@ Each course or activity selects the modules it needs, so that all of them share 
 
 **📚 End-2-End Architecture Design**
   - *📖 Lecture*
-    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design.md)
+    - 📝 [Markdown - Base (MQTT, HTTP)](Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design_base.md)
+    - 📝 [Markdown - Advanced (MQTT, HTTP, CoAP, SenML)](Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design_advanced.md)
 
 # 🧰 Additional Resources
 
