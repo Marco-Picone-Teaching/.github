@@ -34,7 +34,7 @@ Each course or activity selects the modules it needs, so that all of them share 
     - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/iot-software-project-design)
   - *🛠️ Source Code - Playground & Laboratory*
     - [IoT Software Design - Playground](https://github.com/Marco-Picone-Teaching/iot-software-project-design-playground)
-    - [IoT Software Design - Laboratory]()
+    - [IoT Software Design - Laboratory](https://github.com/Marco-Picone-Teaching/iot-software-project-design-laboratory)
 
 ## 🔌 Communication Protocols & Patterns
 
