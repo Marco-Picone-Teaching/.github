@@ -75,6 +75,10 @@ Each course or activity selects the modules it needs, so that all of them share 
   - *📖 Lecture*
     - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/communication-protocols-and-patterns/iot-smart-object-design/iot_smart_object_design.md)
 
+**📚 Interoperable IoT Architectures: the Web of Things (WoT)**
+  - *📖 Lecture*
+    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/communication-protocols-and-patterns/web-of-things/web_of_things.md)
+
 ## 🗂️ Data Formats
 
 **📚 Classic Data Formats: JSON, YAML, TOML & CSV**
@@ -116,6 +120,12 @@ Each course or activity selects the modules it needs, so that all of them share 
 **📚 Edge Computing for the IoT**
   - *📖 Lecture*
     - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/cloud-edge-computing/edge-computing-for-the-iot/edge_computing_for_the_iot.md)
+
+## 🪞 Digital Twin
+
+**📚 IoT & Digital Twin: Introduction & Modeling**
+  - *📖 Lecture*
+    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/digital-twin/digital-twin-introduction-and-modeling/digital_twin_introduction_and_modeling.md)
 
 ## 🧩 End-to-End System Design
 
